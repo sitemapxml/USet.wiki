@@ -19,7 +19,7 @@ The following table show available argumants and variables they set, possible va
 | --install-php-extensions
 | --install-programs
 | --enable-apt-universe
-| --install-webmin         | $conf_install_webmin      | `true`  | true, false     | Skip webmin installation
+| --install-webmin         | $conf_install_webmin      |  true   | true, false     | Skip webmin installation
 | --webmin-port            | $conf_webmin_port         | `false` | `set by user`   | Set Webmin port
 | --webmin-ssl
 | --install-imagemagick
