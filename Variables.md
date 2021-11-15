@@ -10,13 +10,13 @@ The following table show available argumants and variables they set, possible va
 | :---                     | :---                      | :---    | :---            | :---                          |
 | --skip-interaction       | $skip_interaction         | true    | true, false     | Skips user interaction
 | --language               | $conf_language            | `false` | `ISO 639-1`     | Set interface language
-| --disable-colors         | $conf_disable_colors      | true    |                 | Enable or disable screen colors
-| --skip-welcome           | $conf_skip_welcome_screen | true    |                 | Skips welcome screen
+| --disable-colors         | $conf_disable_colors      | true    | true, false     | Enable or disable screen colors
+| --skip-welcome           | $conf_skip_welcome_screen | true    | true, false     | Skips welcome screen
 | --data-folder-name       | $conf_data_folder_name    | `false` | `set by user`   | Set data folder name
 | --data-file-name         | $conf_data_file_name      | `false` | `set by user`   | Set data file name
 | --sslinfo-file-name      | $conf_ssl_info_file_name  | `false` | `set by user`   | Set SSL-Info file name
 | --dbinfo-file-name       | $conf_db_info_file_name   | `false` | `set by user`   |
-| --install-php-extensions |                           | true    | `set by user`   |
+| --install-php-extensions |                           | true    | true, false     |
 | --install-programs
 | --enable-apt-universe
 | --install-webmin         | $conf_install_webmin      |  true   | true, false     | Skip webmin installation
