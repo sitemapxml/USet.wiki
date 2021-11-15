@@ -16,18 +16,18 @@ The following table show available argumants and variables they set, possible va
 | --data-file-name         | $conf_data_file_name      | `false` | `set by user`   | Set data file name
 | --sslinfo-file-name      | $conf_ssl_info_file_name  | `false` | `set by user`   | Set SSL-Info file name
 | --dbinfo-file-name       | $conf_db_info_file_name   | `false` | `set by user`   |
-| --install-php-extensions
+| --install-php-extensions |                           | true    | `set by user`   |
 | --install-programs
 | --enable-apt-universe
 | --install-webmin         | $conf_install_webmin      |  true   | true, false     | Skip webmin installation
 | --webmin-port            | $conf_webmin_port         | `false` | `set by user`   | Set Webmin port
-| --webmin-ssl
-| --install-imagemagick
-| --wp-locale
-| --wp-php-extensions
-| --create-demo-index
-| --create-phpinfo
-| --adminer-buils
+| --webmin-ssl             |                           | true    | true, false     | Configure Webmin SSL
+| --install-imagemagick    |                           | true    | true, false     | Install Imagemagick
+| --wp-locale              |                           | false   |                 | Configure WP Locale
+| --wp-php-extensions      |                           | false   |                 | Wordpress PHP Extension List
+| --create-demo-index      |                           | true    | true, false     | Create index.html during install
+| --create-phpinfo         |                           | true    | true, false     | Create info.php during install
+| --adminer-buils          |                           | false   |                 | Adminer build version
 | --hostname               | $hostname                 | `false` | `set by user`   | Set server default domain
 | --rootpass
 | --unixuser
