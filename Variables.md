@@ -1,7 +1,7 @@
 ### Arguments
 
 The version 3 of USet script introduces command line arguments.
-They can be used in conbination with interactive mode and configuration file. The command line arguments can overwrite settings in configuration file.
+They can be used in combination with interactive mode and configuration file. The command line arguments can overwrite settings in configuration file.
 
 The following table show available argumants and variables they set, possible values and short description of what certain argument does.
 
